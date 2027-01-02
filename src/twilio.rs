@@ -5235,7 +5235,7 @@ impl SipDomainsAuthCallsIpAccessControlListMappingsNamespace {
         params: crate::methods::sip_domains_auth_calls_ip_access_control_list_mappings::ListSipDomainsAuthCallsIpAccessControlListMappingsParams,
         options: Option<&crate::client::RequestOptions>,
     ) -> Result<crate::errors::SdkResponse<crate::methods::sip_domains_auth_calls_ip_access_control_list_mappings::ListSipDomainsAuthCallsIpAccessControlListMappingsResponse>, crate::errors::SdkError>
-    {
+{
         crate::methods::sip_domains_auth_calls_ip_access_control_list_mappings::list_sip_domains_auth_calls_ip_access_control_list_mappings_with_response(&self.config, params, options)
     }
     /// Lists IP Access Control List mappings associated with a SIP domain. Use `PageSize`, `Page`, and `PageToken` to control pagination through the results.
